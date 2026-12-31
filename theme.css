@@ -80,7 +80,6 @@ nav { align-items: center; }
 #theme-toggle svg { display: block; }
 #theme-toggle:is(:hover, :focus-visible) { color: var(--accent); background: var(--line); }
 :root:not([data-theme="dark"]) .sun, [data-theme="dark"] .moon { display: none; }
-#busuanzi_container_site_pv { white-space: nowrap; }
 @media (max-width: 480px) {
     nav { gap: 12px; }
     nav a { font-size: 16px; }

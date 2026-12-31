@@ -20,11 +20,5 @@
                 localStorage.setItem('theme', root.dataset.theme);
             } catch { /* Keep the current page usable without storage. */ }
         });
-
-        // Exclude local previews from the site-wide count.
-        if (!location.hostname.endsWith('.github.io')) return;
-        const counter = document.createElement('script');
-        counter.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
-        document.head.append(counter);
     });
 })();
