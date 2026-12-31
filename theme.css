@@ -98,3 +98,18 @@ body { isolation: isolate; }
 @media print {
     .particle-network { display: none; }
 }
+
+.album {
+    margin-top: 28px;
+    border-block: 1px solid var(--line);
+}
+.album summary {
+    padding: 16px 0;
+    cursor: pointer;
+    font-size: 21px;
+    font-weight: 600;
+}
+.album summary::marker,
+.album summary:hover,
+.album summary:focus-visible { color: var(--accent); }
+.album p { margin: 0 0 20px; color: var(--muted); }
