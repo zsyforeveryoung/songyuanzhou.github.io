@@ -54,3 +54,35 @@ h3 { font-size: 21px; }
     padding-left: 24px;
 }
 .updates-list li { padding-left: 4px; }
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: #0c0e11;
+    --ink: #e2e6ed;
+    --green: #f4f6fa;
+    --muted: #b0bac9;
+    --line: #343a44;
+    --accent: #59d6ce;
+}
+[data-theme="dark"] :is(h1, h2, h3, a) { color: var(--green); }
+[data-theme="dark"] nav a { color: var(--muted); }
+[data-theme="dark"] a:is(:hover, :focus-visible, [aria-current="page"]) { color: var(--accent); }
+[data-theme="dark"] :is(.portrait, .social-link, .empty) { background: #171b21; }
+nav { align-items: center; }
+#theme-toggle {
+    padding: 5px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+}
+#theme-toggle svg { display: block; }
+#theme-toggle:is(:hover, :focus-visible) { color: var(--accent); background: var(--line); }
+:root:not([data-theme="dark"]) .sun, [data-theme="dark"] .moon { display: none; }
+#busuanzi_container_site_pv { white-space: nowrap; }
+@media (max-width: 480px) {
+    nav { gap: 12px; }
+    nav a { font-size: 16px; }
+    footer { flex-wrap: wrap; }
+}

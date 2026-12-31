@@ -353,6 +353,7 @@
         }
     </style>
     <link rel="stylesheet" href="theme.css">
+    <script src="site.js"></script>
 </head>
 <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -363,6 +364,13 @@
             <a href="blog.html">Blog</a>
             <a href="cv.html">CV</a>
             <a href="gaming.html">Gaming</a>
+
+            <button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                    <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+                    <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+                </svg>
+            </button>
         </nav>
     </header>
     <main id="main">
@@ -373,6 +381,6 @@
                 </ul>
         </div>
     </main>
-    <footer><span>&copy; 2026 Songyuan Zhou &middot; <a href="mailto:ztom041010@gmail.com">ztom041010@gmail.com</a></span><a href="index.html">Home</a></footer>
+    <footer><span>&copy; 2026 Songyuan Zhou &middot; <a href="mailto:ztom041010@gmail.com">ztom041010@gmail.com</a><span id="busuanzi_container_site_pv" style="display:none" title="Total page views across this site"> &middot; <span id="busuanzi_value_site_pv"></span> views</span></span><a href="index.html">Home</a></footer>
 </body>
 </html>
